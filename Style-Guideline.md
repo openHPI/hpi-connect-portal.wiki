@@ -1,0 +1,3 @@
+- Toplevel navigation in header bar
+- Other navigation in sidebar on the left (page specific)
+- Labels over input fields
