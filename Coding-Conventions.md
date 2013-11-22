@@ -17,7 +17,7 @@
 * use ‘and’ or ‘or’ to connect statements
 * use single line statements if possible
 * use ||= and a = b or c
-* use {} for single line blocks
+* use {} for single line blocks but never for multiline blocks
 * use ‘ for strings in ruby or js, “ for html
 * def self.method for class methods
 * use 2 spaces for indentation
