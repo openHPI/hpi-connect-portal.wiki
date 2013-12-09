@@ -31,7 +31,7 @@
   - Example:
 
       Before: `<%= label_tag :chair %>`
-      After : `<%= label_tag t("job_offer.chair") %>`
+      After : `<%= label_tag t("activerecord.attributes.job_offer.chair") %>`
 
 + For each view a de.yml and en.yml file should be created in config/locales/views/VIEWNAME
   - the VIEWNAME folder name should be plural
