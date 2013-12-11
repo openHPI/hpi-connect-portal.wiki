@@ -29,11 +29,11 @@ _Note that the following definition is positive-only, meaning: If something is n
 - can give the responsibility for this job offer to another staff of his chair
 - can accept and decline applying students
 
-**deputy (special staff)**
+**deputy (special staff):**
 - can accept and decline job offers that are created in his chair (but are not running yet) 
 - can give this role to another staff of the chair
 
-**admin** is allowed to do everything thats listed above.
+**admin** is allowed to do everything thats listed above, plus:
 - can promote students to staff members
 - can give a staff member the 'deputy' ability (basically sets a boolean to true)
 - can view the additional admin pages (students, wimi and chair overview)
