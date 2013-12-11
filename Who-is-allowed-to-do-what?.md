@@ -1,0 +1,33 @@
+There are the following general roles:
+admin
+staff
+student
+
+and staff has a subcategory: deputy, one for each chair
+
+all roles can do the following:
+- View Job offers, chairs (via dropdown)
+- sort, search and filter job offers
+- login and logout
+- they have a profile which they can edit (and a thumbnail of the profile picture is shown in the navbar) 
+- can contact the staff member who is resonsible for a job offer via a contact button
+
+students:
+- can apply for each open job once
+- can view the public profile of a staff (public profile = profile with all the information the owner off the profile wants to be shown)
+- can view the public profile of a student 
+
+staff:
+- are associated to a chair
+- can create, edit and delete job offers for their chairs
+- can view the private profil of a student and staff
+
+staff who is responsible for a job offer:
+- can give the responsibility for the job offer to another staff of his chair
+- can accept and decline applying students
+- 
+
+deputy (special staff)
+- can accept and decline job offers that are created in his chair 
+
+admin is allowed to do everything: 
