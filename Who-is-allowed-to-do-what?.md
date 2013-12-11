@@ -21,6 +21,7 @@ staff:
 - are associated to a chair
 - can create, edit, delete, reopen and mark as completed job offers for their chairs
 - can view the private profil of a student and staff
+- can view the students who applied for a job offer of their chair
 
 staff who is responsible for a job offer:
 - can give the responsibility for this job offer to another staff of his chair
