@@ -19,15 +19,15 @@ students:
 
 staff:
 - are associated to a chair
-- can create, edit and delete job offers for their chairs
+- can create, edit, delete, reopen and mark as completed job offers for their chairs
 - can view the private profil of a student and staff
 
 staff who is responsible for a job offer:
-- can give the responsibility for the job offer to another staff of his chair
+- can give the responsibility for this job offer to another staff of his chair
 - can accept and decline applying students
-- 
 
 deputy (special staff)
-- can accept and decline job offers that are created in his chair 
+- can accept and decline job offers that are created in his chair (but are not running yet) 
+- can give this role to another staff of the chair
 
-admin is allowed to do everything: 
+admin is allowed to do everything thats listed above. 
