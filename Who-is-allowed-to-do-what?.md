@@ -16,13 +16,12 @@ _Note that the following definition is positive-only, meaning: If something is n
 
 **students:**
 - can apply for each open job once
-- can view the public profile of a staff member (public profile = profile with all the information the owner off the profile wants to be shown)
-- can view the public profile of a student 
+- can view the profile of a staff member (public profile = profile with all the information the owner off the profile wants to be shown)
 
 **staff:**
 - are associated to a chair
 - can create, edit, delete, reopen and mark as completed job offers for their chairs
-- can view the private profile of a student and staff member
+- can view the profile of a student and staff member
 - can view the students who applied for a job offer of their chair
 - can view and sort/search/filter a students-overview page
 
