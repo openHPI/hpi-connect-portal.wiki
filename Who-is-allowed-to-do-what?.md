@@ -5,7 +5,7 @@
 
 Additionally, staff has a subcategory 'deputy'. There is one for each chair. This might be realized with a simple boolean value.
 
-_Note that the following definition is positive-only, meaning: If something is not mentioned, it is not available to the user-group. E.g. students cannot view any private information of other students, thats why it is not mentioned ;)._
+_Note that the following definition is positive-only, meaning: If something is not mentioned, it is not available to the user-group. E.g. students cannot view the students-overview page, thats why it is not mentioned ;)._
 
 **all** roles can do the following:
 - View Job offers, chairs (via dropdown)
