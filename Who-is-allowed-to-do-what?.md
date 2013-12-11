@@ -1,34 +1,40 @@
-There are the following general roles:
-admin
-staff
-student
+**There are the following general roles:**
+- **admin**
+- **staff**
+- **student**
 
-and staff has a subcategory: deputy, one for each chair
+Additionally, staff has a subcategory 'deputy'. There is one for each chair. This might be realized with a simple boolean value.
 
-all roles can do the following:
+_Note that the following definition is positive-only, meaning: If something is not mentioned, it is not available to the user-group. E.g. students cannot view any private information of other students, thats why it is not mentioned ;)._
+
+**all** roles can do the following:
 - View Job offers, chairs (via dropdown)
 - sort, search and filter job offers
 - login and logout
 - they have a profile which they can edit (and a thumbnail of the profile picture is shown in the navbar) 
 - can contact the staff member who is resonsible for a job offer via a contact button
 
-students:
+**students:**
 - can apply for each open job once
 - can view the public profile of a staff (public profile = profile with all the information the owner off the profile wants to be shown)
 - can view the public profile of a student 
 
-staff:
+**staff:**
 - are associated to a chair
 - can create, edit, delete, reopen and mark as completed job offers for their chairs
 - can view the private profil of a student and staff
 - can view the students who applied for a job offer of their chair
 
-staff who is responsible for a job offer:
+**staff who is responsible for a job offer:**
 - can give the responsibility for this job offer to another staff of his chair
 - can accept and decline applying students
 
-deputy (special staff)
+**deputy (special staff)**
 - can accept and decline job offers that are created in his chair (but are not running yet) 
 - can give this role to another staff of the chair
 
-admin is allowed to do everything thats listed above. 
+**admin** is allowed to do everything thats listed above.
+- can promote students to staff members
+- can give a staff member the 'deputy' ability (basically sets a boolean to true)
+- can view the additional admin pages (students, wimi and chair overview)
+- can CRUD chairs
