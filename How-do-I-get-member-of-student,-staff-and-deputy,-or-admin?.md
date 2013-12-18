@@ -1,3 +1,16 @@
+## Concerning the UI of the behaviour described here:
+- on the students-listing display a "Promote" button
+- on button click, open a dialogue:
+  - add refined promotion selection (to what shall the person be promoted)
+    - only display the promotion option that the user is able to provide
+    - e.g. a label + dropdown with "Promote to:" + staff/deputy/admin
+  - add additional options (like a chair selection for the admin)
+  - add a "Do you really want to promote this person?" plus yes/no/cancel
+    - yes does the promotion
+    - no/cancel do not change anything
+    - each option closes the dialogue
+
+## The actual acquiring of roles:
 ### How do I become a member of 'student'? (Default role)
 - when i log in for the fist time
 
