@@ -1,0 +1,32 @@
+**How do I become a member of 'student'?** (Default role)
+- when i log in for the fist time
+
+**How do I become a member of 'staff', granted that I am a student?**
+- contact a deputy of my chair (however you like, email or analog etc.)
+- this deputy will then visit the 'students-listing' page
+- on the students listing page she will search for the user (me)
+- then she can promote me to be a staff member of her chair by clicking:
+  - "Promote to staff of my chair" (or something like that)
+- **SHE WILL NEED TO CONFIRM THIS ACTION IN A DIALOGUE BOX**
+  - "Do you really want to promote this person?" yes/no
+
+**How do I acquire deputy-rights, granted that I am either student or staff member?**
+- contact either: (however you like, email or analog etc.)
+  - one of the deputies of my chair
+  - one of the admins of the website
+- this person will then visit the 'students-listing' page
+- on the students listing page he will search for the user (me)
+- then he can promote me to be a deputy of my chair by clicking either:
+  - for the deputy: "Promote to deputy of my chair"
+  - for the amdin:  "Promote to deputy of chair:" + chair-dropdown
+- **HE WILL NEED TO CONFIRM THIS ACTION IN A DIALOGUE BOX**
+  - "Do you really want to promote this person?" yes/no
+
+**How do I become a member of 'admin', granted that I am either student or staff member?
+- contact one of the admins of the website (however you like, email or analog etc.)
+- the admin will then visit the 'students-listing' page
+- on the students listing page she will search for the user (me)
+- then she can promote me to be an admin of her chair by clicking:
+  - "Promote to admin"
+- **SHE WILL NEED TO CONFIRM THIS ACTION IN A DIALOGUE BOX**
+  - "Do you really want to promote this person?" yes/no
