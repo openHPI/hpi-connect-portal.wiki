@@ -20,8 +20,8 @@
 - on the students listing page she will search for the user (me)
 - then she can promote me to be a staff member of her chair by clicking:
   - "Promote to staff of my chair" (or something like that)
-- **SHE WILL NEED TO CONFIRM THIS ACTION IN A DIALOGUE BOX**
-  - "Do you really want to promote this person?" yes/no
+- **SHE WILL NEED TO CONFIRM THIS ACTION IN THE DIALOGUE BOX**
+  - "Do you really want to promote this person?" yes/no/cancel
 
 ### How do I acquire deputy-rights, granted that I am either student or staff member?
 - contact either: (however you like, email or analog etc.)
@@ -32,8 +32,8 @@
 - then he can promote me to be a deputy of my chair by clicking either:
   - for the deputy: "Promote to deputy of my chair"
   - for the amdin:  "Promote to deputy of chair:" + chair-dropdown
-- **HE WILL NEED TO CONFIRM THIS ACTION IN A DIALOGUE BOX**
-  - "Do you really want to promote this person?" yes/no
+- **HE WILL NEED TO CONFIRM THIS ACTION IN THE DIALOGUE BOX**
+  - "Do you really want to promote this person?" yes/no/cancel
 
 ### How do I become a member of 'admin', granted that I am either student or staff member?
 - contact one of the admins of the website (however you like, email or analog etc.)
@@ -41,8 +41,8 @@
 - on the students listing page she will search for the user (me)
 - then she can promote me to be an admin of her chair by clicking:
   - "Promote to admin"
-- **SHE WILL NEED TO CONFIRM THIS ACTION IN A DIALOGUE BOX**
-  - "Do you really want to promote this person?" yes/no
+- **SHE WILL NEED TO CONFIRM THIS ACTION IN THE DIALOGUE BOX**
+  - "Do you really want to promote this person?" yes/no/cancel
 
 ---
 ### For visualization:
