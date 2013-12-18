@@ -13,6 +13,7 @@
 - have deadlines. hard ones. they have to hurt when people cannot merge stuff in time :P
 - prioritise user-stories
 - ensure the process is clear to everyone, and the information produced alongside is easily accessible
-  - user-stories in the making should maybe not be accessible to everyone
+  - user-stories in the making should maybe not be accessible to everyone (to avoid confusion)
   - only the concrete backlog should be readable by the developers (and everyone else)
   - make sure user-stories and issues/bugs etc. are clearly separated
+- ensure that people know that user-stories might change (or other stories refine older stories)
