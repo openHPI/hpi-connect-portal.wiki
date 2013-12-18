@@ -32,5 +32,5 @@
   - "Do you really want to promote this person?" yes/no
 
 ---
-For visualization:
+### For visualization:
 ![img_20131218_124553](https://f.cloud.github.com/assets/1501017/1773495/10d73156-67e9-11e3-8a81-753c7f472e96.jpg)
