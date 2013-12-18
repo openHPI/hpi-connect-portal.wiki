@@ -21,6 +21,7 @@ _Note that the following definition is positive-only, meaning: If something is n
 **staff:**
 - are associated to a chair
 - can create, edit, delete, reopen and mark as completed job offers for their chairs
+- see students working on a job in a listing on the job-details page
 - can view the profile of a student and staff member
 - can view the students who applied for a job offer of their chair
 - can view and sort/search/filter a students-overview page
