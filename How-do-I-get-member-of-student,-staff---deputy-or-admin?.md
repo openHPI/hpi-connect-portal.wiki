@@ -1,7 +1,7 @@
-## How do I become a member of 'student'? (Default role)
+### How do I become a member of 'student'? (Default role)
 - when i log in for the fist time
 
-## How do I become a member of 'staff', granted that I am a student?
+### How do I become a member of 'staff', granted that I am a student?
 - contact a deputy of my chair (however you like, email or analog etc.)
 - this deputy will then visit the 'students-listing' page
 - on the students listing page she will search for the user (me)
@@ -10,7 +10,7 @@
 - **SHE WILL NEED TO CONFIRM THIS ACTION IN A DIALOGUE BOX**
   - "Do you really want to promote this person?" yes/no
 
-## How do I acquire deputy-rights, granted that I am either student or staff member?
+### How do I acquire deputy-rights, granted that I am either student or staff member?
 - contact either: (however you like, email or analog etc.)
   - one of the deputies of my chair
   - one of the admins of the website
@@ -22,7 +22,7 @@
 - **HE WILL NEED TO CONFIRM THIS ACTION IN A DIALOGUE BOX**
   - "Do you really want to promote this person?" yes/no
 
-## How do I become a member of 'admin', granted that I am either student or staff member?
+### How do I become a member of 'admin', granted that I am either student or staff member?
 - contact one of the admins of the website (however you like, email or analog etc.)
 - the admin will then visit the 'students-listing' page
 - on the students listing page she will search for the user (me)
