@@ -32,9 +32,11 @@ _Note that the following definition is positive-only, meaning: If something is n
 **deputy (special staff):**
 - can accept and decline job offers that are created in his chair (but are not running yet) 
 - can give this role to another staff of the chair
+- can promote a student to a staff of his chair
 
 **admin** is allowed to do everything thats listed above, plus:
-- can promote students to staff members
+- can change roles of users of the HiWi-Portal
 - can give a staff member the 'deputy' ability (basically sets a boolean to true)
 - can view the additional admin pages (students, wimi and chair overview)
 - can CRUD chairs
+- can promote a student to be the deputy of a chair
