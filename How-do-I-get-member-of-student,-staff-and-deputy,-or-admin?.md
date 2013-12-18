@@ -1,5 +1,5 @@
 ## Concerning the UI of the behaviour described here:
-- on the students-listing display a "Promote" button
+- on the students-listing display a "Promote" button for each person
 - on button click, open a dialogue:
   - add refined promotion selection (to what shall the person be promoted)
     - only display the promotion option that the user is able to provide
