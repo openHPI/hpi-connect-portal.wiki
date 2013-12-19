@@ -22,6 +22,7 @@
   - "Promote to staff of my chair" (or something like that)
 - **SHE WILL NEED TO CONFIRM THIS ACTION IN THE DIALOGUE BOX**
   - "Do you really want to promote this person?" yes/no/cancel
+- **Admins have the same ability as the deputy in this case**
 
 ### How do I acquire deputy-rights, granted that I am either student or staff member?
 - contact either: (however you like, email or analog etc.)
