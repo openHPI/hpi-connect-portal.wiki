@@ -33,16 +33,17 @@
 - then he can promote me to be a deputy of my chair by clicking either:
   - for the deputy: "Promote to deputy of my chair"
   - for the amdin:  "Promote to deputy of chair:" + chair-dropdown
-    -  the former deputy isn't a deputy any more (demoted to normal staff of the chair), so there is exactly one deputy for each chair at any given time
+    - the former deputy isn't a deputy any more (demoted to normal staff of the chair), so there is exactly one deputy for each chair at any given time
 - **HE WILL NEED TO CONFIRM THIS ACTION IN THE DIALOGUE BOX**
   - "Do you really want to promote this person?" yes/no/cancel
 
 ### How do I become a member of 'admin', granted that I am either student or staff member?
 - contact one of the admins of the website (however you like, email or analog etc.)
-- the admin will then visit the 'students-listing' page
-- on the students listing page she will search for the user (me)
-- then she can promote me to be an admin of her chair by clicking:
+- the admin will then visit the 'students-listing' page or the 'staff-listing' page
+- on that page she will search for the user (me)
+- then she can promote me to be an admin by clicking:
   - "Promote to admin"
+    - if i was a deputy, i am no deputy any more, so she also needs to select a new deputy in the same step
 - **SHE WILL NEED TO CONFIRM THIS ACTION IN THE DIALOGUE BOX**
   - "Do you really want to promote this person?" yes/no/cancel
 
