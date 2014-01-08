@@ -3,7 +3,7 @@
 - **staff**
 - **student**
 
-Additionally, staff has a subcategory 'deputy'. There is one for each chair. This might be realized with a simple boolean value.
+Additionally, staff has a subcategory 'deputy'. There is one for each chair. This might be realized with a simple boolean value, but can also be a 'real' role.
 
 _Note that the following definition is positive-only, meaning: If something is not mentioned, it is not available to the user-group. E.g. students cannot view the students-overview page, thats why it is not mentioned ;)._
 
@@ -11,7 +11,7 @@ _Note that the following definition is positive-only, meaning: If something is n
 - View Job offers, chairs (via dropdown)
 - sort, search and filter job offers
 - login and logout
-- they have a profile which they can edit (and a thumbnail of the profile picture is shown in the navbar) 
+- they have a profile which they can edit, they cannot edit the profile of others (and a thumbnail of the profile picture is shown in the navbar)
 - can contact the staff member who is resonsible for a job offer via a contact button
 
 **students:**
@@ -32,7 +32,7 @@ _Note that the following definition is positive-only, meaning: If something is n
 
 **deputy (special staff):**
 - can accept and decline job offers that are created in his chair (but are not running yet) 
-- can give this role to another staff of the chair
+- can give this role to another staff of the chair, this will demote the deputy to staff (so that there is only one deputy per chair)
 - can promote a student to a staff of his chair
 
 **admin** is allowed to do everything thats listed above, plus:
