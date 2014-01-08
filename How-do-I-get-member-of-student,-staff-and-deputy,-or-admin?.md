@@ -33,6 +33,7 @@
 - then he can promote me to be a deputy of my chair by clicking either:
   - for the deputy: "Promote to deputy of my chair"
   - for the amdin:  "Promote to deputy of chair:" + chair-dropdown
+    -  the former deputy isn't a deputy any more (demoted to normal staff of the chair), so there is exactly one deputy for each chair at any given time
 - **HE WILL NEED TO CONFIRM THIS ACTION IN THE DIALOGUE BOX**
   - "Do you really want to promote this person?" yes/no/cancel
 
