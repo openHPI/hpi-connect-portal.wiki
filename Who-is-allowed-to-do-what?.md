@@ -34,6 +34,7 @@ _Note that the following definition is positive-only, meaning: If something is n
 - can accept and decline job offers that are created in his chair (but are not running yet) 
 - can give this role to another staff of the chair, this will demote the deputy to staff (so that there is only one deputy per chair)
 - can promote a student to a staff of his chair
+- can remove a staff of his chair from the website.
 
 **admin** is allowed to do everything thats listed above, plus:
 - can change roles of users of the HiWi-Portal
