@@ -1,7 +1,7 @@
 **There are the following general roles:**
-- **admin**
-- **staff**
-- **student**
+- **admin** (id: 3; level: 3)
+- **staff** (id: 2; level: 2)
+- **student** (id: 1; level: 1)
 
 Additionally, staff has a subcategory 'deputy'. There is one for each chair. This might be realized with a simple boolean value, but can also be a 'real' role.
 
