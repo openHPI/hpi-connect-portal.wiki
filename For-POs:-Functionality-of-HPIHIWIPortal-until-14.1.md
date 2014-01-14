@@ -30,3 +30,7 @@ Chair Overview
 
 Job Detail Page
 - Footer is aligned left, instead of centered.
+- don't show 
+
+Job Edit Page
+- allow a start date of "immediatly/ ab sofort"
