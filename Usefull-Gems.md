@@ -1,5 +1,3 @@
-# Usefull Gems
-
 This document contains some information about gems, that we already use in (parts of) our project. This should make it easier for everybody to understand how the gems code is integrated, so it can be used throughout the project. If you include a new usefull gem, please add a section to this document. 
 
 ### CanCan ([Github Site](https://github.com/ryanb/cancan))
