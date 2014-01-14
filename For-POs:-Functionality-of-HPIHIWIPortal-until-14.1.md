@@ -27,7 +27,6 @@
 Chair Overview
 - all chairs appear on one page
 - add chair button is not shown when I don't have the right to use it
-- 
 
 Job Detail Page
 - Footer is aligned left, instead of centered.
