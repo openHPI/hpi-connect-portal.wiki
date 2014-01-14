@@ -1,4 +1,4 @@
-* open URL => can't see any content, just form to login
+* [ ]open URL => can't see any content, just form to login
 * First Login => Profile created, I'm in students listing
 * Logout => my profile still exists
 * Profile Page
