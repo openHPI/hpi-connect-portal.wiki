@@ -14,8 +14,7 @@
 >    
 > **Dear Sir or Madam,**  
 >    
-> with this I would like to apply for the job offer "_[add job offer name & link automatically]_".  
->    
+> I would like to apply for the job offer "_[add job offer name & link automatically]_".  
 >    
 > Kind regards,  
 > _[add name automatically]_  
@@ -27,14 +26,14 @@
 > **Hallo,**  
 >    
 > ein Mitarbeiter ihrer Abteilung oder Firma hat soeben ein neues Stellenangebot erstellt.  
-> Bitte entscheiden sie ob sie diese Stelle freigen möchten, so schnell wie möglich unter der folgenden Addresse:  
+> Bitte entscheiden Sie baldmöglichst, ob sie diese Stelle freigeben möchten. Möglich ist dies unter:
 > _[add name & link to job offer]_  
 >    
 >    
 > Grüße,  
 > _Die Administration des HPI Hiwi Portals._  
 >   
-> (Dies ist eine maschinell erstellte email, bitte antworten sie nicht darauf.)  
+> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
 >    
 > -----------------------------------------  
 >     
