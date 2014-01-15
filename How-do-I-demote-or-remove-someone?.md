@@ -26,3 +26,9 @@ _Note that this should use the same kind of UI-style that is already used for th
 
 ### On removing people from the system
 **The process of removing people from the system is essentially the same as demoting someone, but note that:**
+
+- The dialogue basis is the same no matter who you want to remove: "Removing [person XY] from the system. This will clear all profile data of this person."
+- Admins can remove all kinds of persons in the appropriate listings
+- Deputies can remove staff members of **their chair only**, on the chair-detail page
+- In the special case of removing a deputy, the admin needs to assign a new deputy to the chair
+- Actions need to be confirmed as usual
