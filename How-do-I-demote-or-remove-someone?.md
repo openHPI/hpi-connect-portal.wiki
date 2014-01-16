@@ -11,7 +11,7 @@ _Note that this should use the same kind of UI-style that is already used for th
 **In the special case that the staff member is a deputy**
 
 - I have the additional choice of demoting the person to normal staff member
-- Regardless of what I demote the deputy to, I **must** select a new deputy, so that there is always one deputy per chair (drop down of all users, sort by name)
+- Regardless of what I demote the deputy to, I **must** select a new deputy, so that there is always one deputy per chair (drop down of all users that are not yet deputy of a chair, sort by name)
 - I will have to confirm my action
 
 
