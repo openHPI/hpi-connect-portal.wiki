@@ -17,6 +17,7 @@
 > _Here you can remove somebody entirely from the system._   
 > - If you remove somebody from the system, all their profile information will get deleted, and they will not be linked to any kind of listing on the website anymore. They will also loose their open applications and their positions in already running jobs.  
 > - If you remove a deputy from the system, you will have to select a new deputy for the chair.  
+>
 > **THIS CANNOT BE UNDONE: IF THE PERSON WOULD WANT TO USE THE SYSTEM AGAIN, SHE WILL BE STUDENT AGAIN UPON FIRST LOGIN, AND HAVE AND EMPTY PROFILE**  
 
 **Alert after having clicked "promote":**
