@@ -1,14 +1,19 @@
-### # Promotions
-**If I click on "Promote" on student's listing I would like to get the following information:**
-**Heading: Promote students**
-"Here you can promote students to a staff, a deputy or an admin.
-If you promote a student to staff, he can create new job offers and see a student listing. He can also edit the chair's profile page.
-If you promote a student to deputy, he gets all the rights of a staff member and can promote students to staff of his chair. 
-In case you are a deputy, you will pass all your rights to the student you selected.
-If you promote a student to admin, he has all create, update and read rights."
+### # Promotions / Demotions / Removal
+**If I click on "Promote" on the student or staff listing I would like to get the following information:**  
+> **Promotion**  
+> _Here you can promote somebody to staff, deputy or admin, depending on your own rights._  
+> - If you promote a student to staff, she can create new job offers and see the student listing. She can also edit the chair's profile page.  
+> - If you promote a student or staff member to deputy, he has all the rights of a staff member and can also promote students to new staff of his chair. (Note that in case you are a deputy, you will pass all your deputy rights to the person you selected, but you will remain staff of your chair.)  
+> - If you promote a student or staff member to admin, she has all create, update and read rights."  
+
+**If I click on "Demote" on student or staff listing I would like to get the following information:**
+> **Demotion**
+> _Here you can demote somebody to a student or staff member._  
+> - If you demote a staff member to student, he will loose the ability to create new job offers and see a student listing. He will also loose the ability to edit the chair's profile page.
+> - If you demote a deputy to staff or student, she may loose all the rights of a staff member if you demoted her to student, but she will definitely loose the right to promote students to staff of her chair. You will also have to select a new deputy in this process.  
 
 **Alert after having clicked "promote":**
-"I read all the hints and I'm sure to promote a student."
+"I read all the hints and I'm sure that I want to promote this person." _[Yes][No][Cancel]_
 
 
 ### # Applications:
