@@ -12,7 +12,7 @@
 * avoid superfluous parentheses
 * use parentheses when defining methods with parameters
 * don’t use unless with else
-* use unless instead of if not 
+* use unless instead of if not or if !
 * use || and && for boolean expressions
 * use ‘and’ or ‘or’ to connect statements
 * use single line statements if possible
@@ -20,7 +20,8 @@
 * use {} for single line blocks but never for multiline blocks
 * use ‘ for strings in ruby or js, “ for html
 * def self.method for class methods
-* use 2 spaces for indentation
+* use 2 spaces for indentation for ruby code
+* use symbol: instead of :symbol =>
 * leave 1 space between operators
 * leave 1 new line before classes and methods
 * no useless comments
