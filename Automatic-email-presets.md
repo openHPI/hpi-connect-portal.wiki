@@ -58,3 +58,13 @@ _Optional pirate version :P_
 > Just askin' fo' yer confirmation...  
 >  
 > Yer _HPI Hiwi Portal_  
+
+###Deputy acceptes job offer
+###Deputy ceclined job offer
+###Job closed
+###Job prolonged
+###New job offer for student
+###New application notification
+###application declined
+###application accepted
+
