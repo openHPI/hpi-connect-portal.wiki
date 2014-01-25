@@ -68,7 +68,7 @@
 >    
 > **Dear _[name of staff]_**  
 >    
-> your job offer [add job offer name & link automatically]_ has been accepted. It's now possible for students to apply for this job.
+> your job offer _[add job offer name & link automatically]_ has been accepted. Students can now apply for this job.
 >    
 >  
 > Regards,  
@@ -97,7 +97,7 @@
 >    
 > **Dear _[name of staff]_**  
 >    
-> unfortunately, your job offer [add job offer name & link automatically]_ has not been accepted. It will not be displayed on the HPI-HiWi-Portal For further information please contact _[name of deputy]_.
+> unfortunately, your job offer _[add job offer name & link automatically]_ has not been accepted. It will not be displayed on the HPI-HiWi-Portal For further information please contact _[name of deputy]_.
 >    
 >  
 > Kind regards,  
@@ -203,7 +203,7 @@
 
 > (For an english translation, scroll down.)  
 >    
-> **Hallo [name of staff],**  
+> **Hallo _[name of staff]_,**  
 >    
 > _[name of applicant & link to profile]_ hat sich auf das Jobabgebot _[add job offer name & link automatically]_ beworben. Schau dir das Profil an und entscheide, ob du diese Bewerbung bestätigen möchtest.
 >    
