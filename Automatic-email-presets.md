@@ -1,5 +1,7 @@
 ### Application email
 
+> (For an English translation, scroll down.)  
+> 
 > **Sehr geehrte Damen und Herren,**  
 >    
 > Hiermit bewerbe ich mich um die von Ihnen angebotene Stelle "_[add job offer name & link automatically]_".  
@@ -21,7 +23,9 @@
 
 
 ### Notification of new job-offer for deputy
-  
+
+> (For an English translation, scroll down.)  
+> 
 > **Hallo _[name of staff]_,**  
 >    
 > ein Mitarbeiter deiner Abteilung oder Firma hat soeben ein neues Stellenangebot erstellt.  
@@ -52,7 +56,7 @@
 
 ### Deputy accepted job offer
 
-> (For an english translation, scroll down.)  
+> (For an English translation, scroll down.)  
 >    
 > **Hallo _[name of staff]_,**  
 >    
@@ -81,7 +85,7 @@
  
 ### Deputy declined job offer 
 
-> (For an english translation, scroll down.)  
+> (For an English translation, scroll down.)  
 >    
 > **Hallo _[name of staff]_,**  
 >    
@@ -109,8 +113,10 @@
 
 
 ### Job closed
->
-> Hallo _[name of student/staff]_,
+
+> (For an English translation, scroll down.)  
+> 
+> **Hallo _[name of student/staff]_,**
 >
 > der Job _[add job offer name & link automatically]_ wurde soeben geschlossen. Dieser Job kann nun nur noch über das Archiv (_[link to archive]_) gefunden werden.
 >   
@@ -137,9 +143,11 @@
   
 ### Job prolonged
 
-> Hallo _[name of student/staff]_,
+> (For an English translation, scroll down.)  
+> 
+> **Hallo _[name of student/staff]_,**  
 >
-> der Job _[add job offer name & link automatically]_ wurde soeben verlängert. Das neue Enddatum ist: _[new end date]_. 
+> der Job _[add job offer name & link automatically]_ wurde soeben verlängert. Das neue Enddatum ist: _[new end date]_.  
 >  
 >    
 > Grüße,  
@@ -163,15 +171,17 @@
 
 ### New job offer for student
 
-> Hallo _[name of student]_,
->
-> gute Nachrichten: Es gibt neue Jobangebote, die Dich interessieren könnten: 
-> - _[matching job offer name & link]_
-> - _[matching job offer name & link]_
-> - _[matching job offer name & link]_
-> - _[...]_
+> (For an English translation, scroll down.)  
 > 
-> Vielleicht ist ja was Passendes für dich dabei? 
+> **Hallo _[name of student]_,**  
+>
+> gute Nachrichten: Es gibt neue Jobangebote, die Dich interessieren könnten:  
+> - _[matching job offer name & link]_  
+> - _[matching job offer name & link]_  
+> - _[matching job offer name & link]_  
+> - _[...]_  
+>   
+> Vielleicht ist ja was Passendes für dich dabei?   
 >   
 >      
 > Grüße,  
@@ -181,15 +191,15 @@
 >
 > -----------------------------------------  
 >    
-> **Dear _[name of staff]_**  
+> **Dear _[name of student]_,**  
 >    
-> good news! There are new job offers that might be interesting for you:
-> - _[matching job offer name & link]_
-> - _[matching job offer name & link]_
-> - _[matching job offer name & link]_
-> - _[...]_
-> 
-> Visit our HPI-HiWi-Portal if you're interested!
+> good news! There are new job offers that might be interesting for you:  
+> - _[matching job offer name & link]_  
+> - _[matching job offer name & link]_  
+> - _[matching job offer name & link]_  
+> - _[...]_  
+>   
+> Visit our HPI-HiWi-Portal if you're interested!   
 >    
 >     
 > Regards,  
@@ -201,7 +211,7 @@
 
 ### New application notification
 
-> (For an english translation, scroll down.)  
+> (For an English translation, scroll down.)  
 >    
 > **Hallo _[name of staff]_,**  
 >    
@@ -230,7 +240,7 @@
 
 ### Application declined
 
-> (For an english translation, scroll down.)  
+> (For an English translation, scroll down.)  
 >    
 > **Hallo _[name of student]_,**  
 >    
@@ -261,7 +271,7 @@
 
 ### Application accepted
 
-> (For an english translation, scroll down.)  
+> (For an English translation, scroll down.)  
 >    
 > **Hallo _[name of student]_,**  
 >    
