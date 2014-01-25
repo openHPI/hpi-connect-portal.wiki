@@ -14,6 +14,7 @@
 >    
 > I would like to apply for the job offer "_[add job offer name & link automatically]_".  
 >    
+>  
 > Kind regards,  
 > _[add name automatically]_  
 
@@ -21,7 +22,7 @@
 
 ### Notification of new job-offer for deputy
   
-> **Hallo [name of staff],**  
+> **Hallo _[name of staff]_,**  
 >    
 > ein Mitarbeiter deiner Abteilung oder Firma hat soeben ein neues Stellenangebot erstellt.  
 > Bitte entscheide baldmöglichst, ob du diese Stelle freigeben möchtest. Möglich ist dies unter:
@@ -35,7 +36,7 @@
 >    
 > -----------------------------------------  
 >     
-> **Hello [name of staff],**  
+> **Dear _[name of staff]_,**  
 >    
 > a staff member of your department or company has just created a new job offer.  
 > Please accept or decline this offer as soon as possible on this page:  
@@ -53,7 +54,7 @@
 
 > (For an english translation, scroll down.)  
 >    
-> **Hallo [name of staff],**  
+> **Hallo _[name of staff]_,**  
 >    
 > Dein Jobangebot _[add job offer name & link automatically]_ wurde bestätigt. Studenten können sich jetzt für dein Angebot bewerben.  
 >    
@@ -69,6 +70,7 @@
 >    
 > your job offer [add job offer name & link automatically]_ has been accepted. It's now possible for students to apply for this job.
 >    
+>  
 > Regards,  
 > _The HPI-Hiwi-Portal Team._
 >
@@ -97,6 +99,7 @@
 >    
 > unfortunately, your job offer [add job offer name & link automatically]_ has not been accepted. For further information please contact _[name of deputy]_.
 >    
+>  
 > Kind regards,  
 > _The HPI-Hiwi-Portal Team._
 >
@@ -110,7 +113,8 @@
 > Hallo _[name of student/staff]_,
 >
 > der Job _[add job offer name & link automatically]_ wurde soeben geschlossen. Dieser Job kann nun nur noch über das Archiv (_[link to archive]_) gefunden werden.
->
+>   
+>   
 > Grüße,  
 > _Das HPI-Hiwi-Portal Team._  
 >  
@@ -122,6 +126,7 @@
 >    
 > the job _[add job offer name & link automatically]_ has now ended. You can find it in our archive (_[link to archive]_).
 >    
+>   
 > Regards,  
 > _The HPI-Hiwi-Portal Team._
 >
@@ -135,7 +140,8 @@
 > Hallo _[name of student/staff]_,
 >
 > der Job _[add job offer name & link automatically]_ wurde soeben verlängert. Das neue Enddatum ist: _[new end date]_. 
->
+>  
+>    
 > Grüße,  
 > _Das HPI-Hiwi-Portal Team._
 >
@@ -147,6 +153,7 @@
 >    
 > the job _[add job offer name & link automatically]_ has been prolonged. The new end date is: _[new end date]_.
 >    
+>     
 > Regards,  
 > _The HPI-Hiwi-Portal Team._
 >
@@ -165,7 +172,8 @@
 > - _[...]_
 > 
 > Vielleicht ist ja was Passendes für dich dabei? 
->
+>   
+>      
 > Grüße,  
 > _Das HPI-Hiwi-Portal Team._
 >
@@ -183,6 +191,7 @@
 > 
 > Visit our HPI-Hiwi-Portal if you're interested!
 >    
+>     
 > Regards,  
 > _The HPI-Hiwi-Portal Team._
 >
@@ -241,6 +250,7 @@
 > Why don't you try it again and have a look at our job offers _[add link to job offer overview]_? 
 > Many interesting job offers are just waiting for you!
 >    
+>   
 > Regards,  
 > _The HPI-Hiwi-Portal Team._
 >
@@ -268,7 +278,8 @@
 >    
 > congratulation! Your application for the job offer _[add job offer name & link automatically]_ has been accepted. We wish you all the best for you new job!
 >    
+>    
 > Regards,  
 > _The HPI-Hiwi-Portal Team._
 >
-> (This is an automatically created email, please do not respond to it.) 
+> (This is an automatically created email, please do not respond to it.)  
