@@ -61,7 +61,8 @@
 > Mit freundlichen Grüßen,  
 > das HPI-Hiwi-Portal Team   
 >
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)    
+> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+>  
 > -----------------------------------------  
 >    
 > **Dear _[name of staff]_**  
@@ -86,7 +87,8 @@
 > Mit freundlichen Grüßen,  
 > das HPI-Hiwi-Portal Team   
 >  
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.) 
+> 
 > -----------------------------------------  
 >    
 > **Dear _[name of staff]_**  
@@ -109,6 +111,7 @@
 > das HPI-Hiwi-Portal Team 
 >
 > (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+>
 > -----------------------------------------  
 >    
 > **Dear _[name of student/staff]_**  
@@ -132,7 +135,8 @@
 > Mit freundlichen Grüßen,  
 > das HPI-Hiwi-Portal Team 
 >
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.) 
+> 
 > -----------------------------------------  
 >    
 > **Dear _[name of staff]_**  
@@ -158,6 +162,7 @@
 > das HPI-Hiwi-Portal Team 
 >
 > (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+>
 > -----------------------------------------  
 >    
 > **Dear _[name of staff]_**  
@@ -183,9 +188,11 @@
 >    
 >    
 > Mit freundlichen Grüßen,  
-> das HPI-Hiwi-Portal Team   
+> das HPI-Hiwi-Portal Team  
 >  
 > (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+
+>
 > -----------------------------------------  
 >    
 > **Dear _[name of staff]_**  
@@ -210,7 +217,8 @@
 > Mit freundlichen Grüßen,  
 > das HPI-Hiwi-Portal Team   
 >  
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)
+> 
 > ----------------------------------------- 
 >
 > **Dear _[name of staff]_**  
