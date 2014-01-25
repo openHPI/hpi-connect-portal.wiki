@@ -25,7 +25,7 @@
 > **Hallo _[name of staff]_,**  
 >    
 > ein Mitarbeiter deiner Abteilung oder Firma hat soeben ein neues Stellenangebot erstellt.  
-> Bitte entscheide baldmöglichst, ob du diese Stelle freigeben möchtest. Möglich ist dies unter:
+> Bitte entscheide baldmöglichst, ob du diese Stelle freigeben möchtest. Möglich ist dies unter:  
 > _[add name & link to job offer]_  
 >    
 >    
