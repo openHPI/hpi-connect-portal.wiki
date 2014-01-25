@@ -270,7 +270,7 @@
 >    
 > Grüße,  
 > _Das HPI-Hiwi-Portal Team._  
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >
 > ----------------------------------------- 
 >
