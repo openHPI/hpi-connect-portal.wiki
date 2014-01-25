@@ -30,7 +30,7 @@
 >    
 >    
 > Grüße,  
-> _Das HPI-Hiwi-Portal Team._  
+> _Das HPI-HiWi-Portal Team._  
 >   
 > (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >    
@@ -44,7 +44,7 @@
 >    
 >    
 > Regards,  
-> _The HPI-Hiwi-Portal Team._  
+> _The HPI-HiWi-Portal Team._  
 >   
 > (This is an automatically created email, please do not respond to it.)  
 
@@ -56,11 +56,11 @@
 >    
 > **Hallo _[name of staff]_,**  
 >    
-> Dein Jobangebot _[add job offer name & link automatically]_ wurde bestätigt. Studenten können sich jetzt für dein Angebot bewerben.  
+> dein Jobangebot _[add job offer name & link automatically]_ wurde bestätigt. Studenten können sich jetzt für dein Angebot bewerben.  
 >    
 >    
 > Grüße,  
-> _Das HPI-Hiwi-Portal Team_. 
+> _Das HPI-HiWi-Portal Team_. 
 >
 > (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >  
@@ -72,7 +72,7 @@
 >    
 >  
 > Regards,  
-> _The HPI-Hiwi-Portal Team._
+> _The HPI-HiWi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
@@ -83,13 +83,13 @@
 
 > (For an english translation, scroll down.)  
 >    
-> **Hallo [name of staff],**  
+> **Hallo _[name of staff]_,**  
 >    
-> Dein Jobangebot _[add job offer name & link automatically]_ wurde leider nicht bestätigt und wird nicht auf dem HPI-Hiwi-Portal zu finden sein. Bei Rückfragen wende dich bitte an _[name of deputy]_.  
+> Dein Jobangebot _[add job offer name & link automatically]_ wurde leider nicht bestätigt und wird nicht auf dem HPI-HiWi-Portal zu finden sein. Bei Rückfragen wende dich bitte an _[name of deputy]_.  
 >    
 >    
 > Grüße,  
-> _Das HPI-Hiwi-Portal Team._  
+> _Das HPI-HiWi-Portal Team._  
 >  
 > (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.) 
 > 
@@ -97,11 +97,11 @@
 >    
 > **Dear _[name of staff]_**  
 >    
-> unfortunately, your job offer [add job offer name & link automatically]_ has not been accepted. For further information please contact _[name of deputy]_.
+> unfortunately, your job offer [add job offer name & link automatically]_ has not been accepted. It will not be displayed on the HPI-HiWi-Portal For further information please contact _[name of deputy]_.
 >    
 >  
 > Kind regards,  
-> _The HPI-Hiwi-Portal Team._
+> _The HPI-HiWi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
@@ -116,7 +116,7 @@
 >   
 >   
 > Grüße,  
-> _Das HPI-Hiwi-Portal Team._  
+> _Das HPI-HiWi-Portal Team._  
 >  
 > (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >
@@ -128,7 +128,7 @@
 >    
 >   
 > Regards,  
-> _The HPI-Hiwi-Portal Team._
+> _The HPI-HiWi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
@@ -143,7 +143,7 @@
 >  
 >    
 > Grüße,  
-> _Das HPI-Hiwi-Portal Team._
+> _Das HPI-HiWi-Portal Team._
 >
 > (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.) 
 > 
@@ -155,7 +155,7 @@
 >    
 >     
 > Regards,  
-> _The HPI-Hiwi-Portal Team._
+> _The HPI-HiWi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
@@ -175,7 +175,7 @@
 >   
 >      
 > Grüße,  
-> _Das HPI-Hiwi-Portal Team._
+> _Das HPI-HiWi-Portal Team._
 >
 > (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >
@@ -189,11 +189,11 @@
 > - _[matching job offer name & link]_
 > - _[...]_
 > 
-> Visit our HPI-Hiwi-Portal if you're interested!
+> Visit our HPI-HiWi-Portal if you're interested!
 >    
 >     
 > Regards,  
-> _The HPI-Hiwi-Portal Team._
+> _The HPI-HiWi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
@@ -209,7 +209,7 @@
 >    
 >    
 > Grüße,  
-> _Das HPI-Hiwi-Portal Team._  
+> _Das HPI-HiWi-Portal Team._  
 >  
 > (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >
@@ -221,7 +221,7 @@
 >  
 >    
 > Regards,  
-> _The HPI-Hiwi-Portal Team._  
+> _The HPI-HiWi-Portal Team._  
 >
 > (This is an automatically created email, please do not respond to it.)  
 
@@ -238,7 +238,7 @@
 >    
 >    
 > Grüße,  
-> _Das HPI-Hiwi-Portal Team._   
+> _Das HPI-HiWi-Portal Team._   
 >  
 > (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)
 > 
@@ -252,7 +252,7 @@
 >    
 >   
 > Regards,  
-> _The HPI-Hiwi-Portal Team._
+> _The HPI-HiWi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
@@ -269,7 +269,7 @@
 >    
 >    
 > Grüße,  
-> _Das HPI-Hiwi-Portal Team._  
+> _Das HPI-HiWi-Portal Team._  
 > (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >
 > ----------------------------------------- 
@@ -280,6 +280,6 @@
 >    
 >    
 > Regards,  
-> _The HPI-Hiwi-Portal Team._
+> _The HPI-HiWi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
