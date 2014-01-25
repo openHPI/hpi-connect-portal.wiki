@@ -104,7 +104,7 @@
 > unfortunately, your job offer _[add job offer name & link automatically]_ has not been accepted. It will not be displayed on the HPI-HiWi-Portal For further information please contact _[name of deputy]_.
 >    
 >  
-> Kind regards,  
+> Regards,  
 > _The HPI-HiWi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
@@ -279,7 +279,8 @@
 >    
 >    
 > Grüße,  
-> _Das HPI-HiWi-Portal Team._  
+> _Das HPI-HiWi-Portal Team._   
+>   
 > (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >
 > ----------------------------------------- 
