@@ -1,6 +1,5 @@
 ### Application email
 
->    
 > **Sehr geehrte Damen und Herren,**  
 >    
 > Hiermit bewerbe ich mich um die von Ihnen angebotene Stelle "_[add job offer name & link automatically]_".  
@@ -18,24 +17,25 @@
 > Kind regards,  
 > _[add name automatically]_  
 
+
+
 ### Notification of new job-offer for deputy
   
+> **Hallo [name of staff],**  
 >    
-> **Hallo,**  
->    
-> ein Mitarbeiter ihrer Abteilung oder Firma hat soeben ein neues Stellenangebot erstellt.  
-> Bitte entscheiden Sie baldmöglichst, ob sie diese Stelle freigeben möchten. Möglich ist dies unter:
+> ein Mitarbeiter deiner Abteilung oder Firma hat soeben ein neues Stellenangebot erstellt.  
+> Bitte entscheide baldmöglichst, ob du diese Stelle freigeben möchtest. Möglich ist dies unter:
 > _[add name & link to job offer]_  
 >    
 >    
 > Grüße,  
-> _Die Administration des HPI Hiwi Portals._  
+> _Das HPI-Hiwi-Portal Team._  
 >   
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >    
 > -----------------------------------------  
 >     
-> **Hello,**  
+> **Hello [name of staff],**  
 >    
 > a staff member of your department or company has just created a new job offer.  
 > Please accept or decline this offer as soon as possible on this page:  
@@ -43,13 +43,13 @@
 >    
 >    
 > Regards,  
-> _The HPI-Hiwi-Portal team._  
+> _The HPI-Hiwi-Portal Team._  
 >   
 > (This is an automatically created email, please do not respond to it.)  
 
 
 
-###Deputy accepts job offer
+### Deputy accepted job offer
 
 > (For an english translation, scroll down.)  
 >    
@@ -58,10 +58,10 @@
 > Dein Jobangebot _[add job offer name & link automatically]_ wurde bestätigt. Studenten können sich jetzt für dein Angebot bewerben.  
 >    
 >    
-> Mit freundlichen Grüßen,  
-> das HPI-Hiwi-Portal Team   
+> Grüße,  
+> _Das HPI-Hiwi-Portal Team_. 
 >
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >  
 > -----------------------------------------  
 >    
@@ -69,25 +69,27 @@
 >    
 > your job offer [add job offer name & link automatically]_ has been accepted. It's now possible for students to apply for this job.
 >    
-> Kind regards,  
-> your HPI-Hiwi-Portal Team
+> Regards,  
+> _The HPI-Hiwi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
+
+
  
-###Deputy declined job offer 
+### Deputy declined job offer 
 
 > (For an english translation, scroll down.)  
 >    
 > **Hallo [name of staff],**  
 >    
-> Dein Jobangebot _[add job offer name & link automatically]_ wurde leider nicht bestätigt und wird nicht als Jobangebot auf dem HPI-Hiwi-Portal zu finden sein. Um zu erfahren, warum dein Jobangebot nicht bestätigt wurde, wende dich bitte an  _[name of deputy]_.  
+> Dein Jobangebot _[add job offer name & link automatically]_ wurde leider nicht bestätigt und wird nicht auf dem HPI-Hiwi-Portal zu finden sein. Bei Rückfragen wende dich bitte an _[name of deputy]_.  
 >    
 >    
-> Mit freundlichen Grüßen,  
-> das HPI-Hiwi-Portal Team   
+> Grüße,  
+> _Das HPI-Hiwi-Portal Team._  
 >  
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.) 
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.) 
 > 
 > -----------------------------------------  
 >    
@@ -96,162 +98,177 @@
 > unfortunately, your job offer [add job offer name & link automatically]_ has not been accepted. For further information please contact _[name of deputy]_.
 >    
 > Kind regards,  
-> your HPI-Hiwi-Portal Team
+> _The HPI-Hiwi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
 
-###Job closed
+
+
+### Job closed
 >
->Hallo _[name of student/staff]_,
+> Hallo _[name of student/staff]_,
 >
->der Job _[name of joboffer]_ wurde soeben geschlossen. Dieser Job kann nun über das Archiv _[link to archive]_ gefunden werden.
+> der Job _[add job offer name & link automatically]_ wurde soeben geschlossen. Dieser Job kann nun nur noch über das Archiv (_[link to archive]_) gefunden werden.
 >
-> Mit freundlichen Grüßen,  
-> das HPI-Hiwi-Portal Team 
->
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+> Grüße,  
+> _Das HPI-Hiwi-Portal Team._  
+>  
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >
 > -----------------------------------------  
 >    
 > **Dear _[name of student/staff]_**  
 >    
-> job offer _[add job offer name & link automatically]_ is now closed. You can now find it in our archive _[link to archive]_.
+> the job _[add job offer name & link automatically]_ has now ended. You can find it in our archive (_[link to archive]_).
 >    
-> Kind regards,  
-> your HPI-Hiwi-Portal Team
+> Regards,  
+> _The HPI-Hiwi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
 
 
   
-###Job prolonged
+### Job prolonged
 
->Hallo _[name of staff]_,
+> Hallo _[name of student/staff]_,
 >
->der Job _[name of joboffer]_ wurde soeben verlängert. Das neue Enddatum ist: _[new end date]_. 
+> der Job _[add job offer name & link automatically]_ wurde soeben verlängert. Das neue Enddatum ist: _[new end date]_. 
 >
-> Mit freundlichen Grüßen,  
-> das HPI-Hiwi-Portal Team 
+> Grüße,  
+> _Das HPI-Hiwi-Portal Team._
 >
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.) 
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.) 
 > 
 > -----------------------------------------  
 >    
-> **Dear _[name of staff]_**  
+> **Dear _[name of student/staff]_**  
 >    
-> job offer _[add job offer name & link automatically]_ has been prolonged. The new end date is: _[new end date]_.
+> the job _[add job offer name & link automatically]_ has been prolonged. The new end date is: _[new end date]_.
 >    
-> Kind regards,  
-> your HPI-Hiwi-Portal Team
+> Regards,  
+> _The HPI-Hiwi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
 
 
-###New job offer for student
+### New job offer for student
 
->Hallo _[name of student]_,
+> Hallo _[name of student]_,
 >
->gute Nachrichten: Es gibt neue Jobangebote, die Dich interessieren könnten: 
-> _[matching job offer listing]_
->Vielleicht ist ja was Passendes für dich dabei? 
+> gute Nachrichten: Es gibt neue Jobangebote, die Dich interessieren könnten: 
+> - _[matching job offer name & link]_
+> - _[matching job offer name & link]_
+> - _[matching job offer name & link]_
+> - _[...]_
+> 
+> Vielleicht ist ja was Passendes für dich dabei? 
 >
-> Mit freundlichen Grüßen,  
-> das HPI-Hiwi-Portal Team 
+> Grüße,  
+> _Das HPI-Hiwi-Portal Team._
 >
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >
 > -----------------------------------------  
 >    
 > **Dear _[name of staff]_**  
 >    
 > good news! There are new job offers that might be interesting for you:
-> _[add job offer listing]_ 
+> - _[matching job offer name & link]_
+> - _[matching job offer name & link]_
+> - _[matching job offer name & link]_
+> - _[...]_
+> 
 > Visit our HPI-Hiwi-Portal if you're interested!
 >    
-> Kind regards,  
-> your HPI-Hiwi-Portal Team
+> Regards,  
+> _The HPI-Hiwi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
 
 
-###New application notification
+### New application notification
 
 > (For an english translation, scroll down.)  
 >    
 > **Hallo [name of staff],**  
 >    
-> _[name of applicant ]_ hat sich auf das Jobabgebot _[add job offer name & link automatically]_ beworben. Schau dir sein Profil an und entscheide dann, ob du diese Bewerbung bestätigen möchtest.
+> _[name of applicant & link to profile]_ hat sich auf das Jobabgebot _[add job offer name & link automatically]_ beworben. Schau dir das Profil an und entscheide, ob du diese Bewerbung bestätigen möchtest.
 >    
 >    
-> Mit freundlichen Grüßen,  
-> das HPI-Hiwi-Portal Team  
+> Grüße,  
+> _Das HPI-Hiwi-Portal Team._  
 >  
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
-
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
 >
 > -----------------------------------------  
 >    
 > **Dear _[name of staff]_**  
 >    
->[name of applicant ]_ applied for the job offer _[add job offer name & link automatically]_.  Have a look at his profile and decide if you want to confirm his application.
+> _[name of applicant & link to profile]_ applied for the job offer _[add job offer name & link automatically]_. Have a look at the profile and decide if you want to confirm this application.
 >  
 >    
-> Kind regards,  
-> your HPI-Hiwi-Portal Team
+> Regards,  
+> _The HPI-Hiwi-Portal Team._  
 >
 > (This is an automatically created email, please do not respond to it.)  
 
-###application declined
+
+
+
+### Application declined
 
 > (For an english translation, scroll down.)  
 >    
 > **Hallo _[name of student]_,**  
 >    
-> deine Berbung auf das Jobangebot _[add job offer name & link automatically]_ wurde leider nicht bestätigt. Probier's doch einfach nochmal und stöber in unseren Jobangeboten _[add link to job offer overview]_ beworben. Es warten viele spannende Angebote auf dich! 
+> leider wurde deine Berbung auf das Jobangebot _[add job offer name & link automatically]_ nicht bestätigt. Probier's doch einfach nochmal und stöber in unseren Jobangeboten _[add link to job offer overview]_. Es warten viele spannende Angebote auf dich! 
 >    
 >    
-> Mit freundlichen Grüßen,  
-> das HPI-Hiwi-Portal Team   
+> Grüße,  
+> _Das HPI-Hiwi-Portal Team._   
 >  
-> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)
 > 
 > ----------------------------------------- 
 >
-> **Dear _[name of staff]_**  
+> **Dear _[name of student]_**  
 >    
-> we're sorry, your application for job ffer [name of applicant ]_ hasn't been accepted.
-> Just try it again and have a look at our job offers add link to job offer overview]_. 
-> There are many interesting job offers for you!
+> we're sorry, your application for the job offer _[add job offer name & link automatically]_ has not been accepted.
+> Why don't you try it again and have a look at our job offers _[add link to job offer overview]_? 
+> Many interesting job offers are just waiting for you!
 >    
-> Kind regards,  
-> your HPI-Hiwi-Portal Team
+> Regards,  
+> _The HPI-Hiwi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
 
-###application accepted
+
+
+
+### Application accepted
 
 > (For an english translation, scroll down.)  
 >    
 > **Hallo _[name of student]_,**  
 >    
-> glückwunsch! Deine Bewerbung auf das Jobangebot _[add job offer name & link automatically]_ wurde estätigt. Wir freuen uns, dich als unseren neuen studentischen Mitarbeiter begrüßen zu können und wünschen dir alles Gute für deinen neuen Job!
+> Glückwunsch! Deine Bewerbung auf das Jobangebot _[add job offer name & link automatically]_ wurde angenommen. Wir wünschen dir alles Gute für deinen neuen Job!
 >    
 >    
-> Mit freundlichen Grüßen,  
-> das HPI-Hiwi-Portal Team   
+> Grüße,  
+> _Das HPI-Hiwi-Portal Team._  
+> (Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
 >
-(Dies ist eine maschinell erstellte Email, bitte antworten Sie nicht darauf.)  
 > ----------------------------------------- 
 >
-> **Dear _[name of staff]_**  
+> **Dear _[name of student]_**  
 >    
-> congratulations! Your application for the job offer _[add job offer name & link automatically]_ has been accepted. We wish you all the best for you new job!
+> congratulation! Your application for the job offer _[add job offer name & link automatically]_ has been accepted. We wish you all the best for you new job!
 >    
-> Kind regards,  
-> your HPI-Hiwi-Portal Team
+> Regards,  
+> _The HPI-Hiwi-Portal Team._
 >
-> (This is an automatically created email, please do not respond to it.)  
+> (This is an automatically created email, please do not respond to it.) 
