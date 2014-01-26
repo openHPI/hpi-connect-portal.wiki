@@ -3,7 +3,7 @@
 - **staff** (id: 2; level: 2)
 - **student** (id: 1; level: 1)
 
-Additionally, staff has a subcategory 'deputy'. There is one for each chair. This might be realized with a simple boolean value, but can also be a 'real' role.
+Additionally, staff has a subcategory 'deputy'. There is one for each employer. This is realized by a foreign key in the employers model.
 
 _Note that the following definition is positive-only, meaning: If something is not mentioned, it is not available to the user-group. E.g. students cannot view the students-overview page, thats why it is not mentioned ;)._
 
