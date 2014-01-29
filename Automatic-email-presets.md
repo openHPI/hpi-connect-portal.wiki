@@ -1,25 +1,53 @@
-### Application email
+### Application email (text thats shown on default when I click on apply)
+ ## on the german version:
 
-> (For an English translation, scroll down.)  
-> 
 > **Sehr geehrte Damen und Herren,**  
 >    
-> Hiermit bewerbe ich mich um die von Ihnen angebotene Stelle "_[add job offer name & link automatically]_".  
+> Hiermit bewerbe ich mich um die von Ihnen angebotene Stelle.  
 >    
 >    
 > Mit freundlichen Grüßen,  
-> _[add name automatically]_  
+  
 >    
-> -----------------------------------------  
+> ## or on the english version
 >    
 > **Dear Sir or Madam,**  
 >    
-> I would like to apply for the job offer "_[add job offer name & link automatically]_".  
+> I would like to apply for your job offer.
 >    
 >  
-> Kind regards,  
-> _[add name automatically]_  
+> Kind regards,   
 
+The text will be submitted as a part of the next email:
+
+### New application notification
+
+> (For an English translation, scroll down.)  
+>    
+> **Hallo _[name of staff]_,**  
+>    
+> _[name of applicant & link to profile]_ hat sich auf das Jobabgebot _[add job offer name & link automatically]_ beworben. Schau dir das Profil an und entscheide, ob du diese Bewerbung bestätigen möchtest.
+>    
+>    
+> Grüße,  
+> _Das HPI-HiWi-Portal Team._  
+>  
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
+>
+> -----------------------------------------  
+>    
+> **Dear _[name of staff]_**  
+>    
+> _[name of applicant & link to profile]_ applied for the job offer _[add job offer name & link automatically]_. Have a look at the profile and decide if you want to confirm this application.
+>  
+>    
+> Regards,  
+> _The HPI-HiWi-Portal Team._  
+>
+> (This is an automatically created email, please do not respond to it.)  
+>
+>
+> [application email text the applicant wrote from above]
 
 
 ### Notification of new job-offer for deputy
@@ -209,31 +237,6 @@
 
 
 
-### New application notification
-
-> (For an English translation, scroll down.)  
->    
-> **Hallo _[name of staff]_,**  
->    
-> _[name of applicant & link to profile]_ hat sich auf das Jobabgebot _[add job offer name & link automatically]_ beworben. Schau dir das Profil an und entscheide, ob du diese Bewerbung bestätigen möchtest.
->    
->    
-> Grüße,  
-> _Das HPI-HiWi-Portal Team._  
->  
-> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)  
->
-> -----------------------------------------  
->    
-> **Dear _[name of staff]_**  
->    
-> _[name of applicant & link to profile]_ applied for the job offer _[add job offer name & link automatically]_. Have a look at the profile and decide if you want to confirm this application.
->  
->    
-> Regards,  
-> _The HPI-HiWi-Portal Team._  
->
-> (This is an automatically created email, please do not respond to it.)  
 
 
 
