@@ -116,7 +116,7 @@
 
 > (For an English translation, scroll down.)  
 > 
-> **Hallo _[name of student/staff]_,**
+> **Hallo _[name administration]_,**
 >
 > der Job _[add job offer name & link automatically]_ wurde soeben geschlossen. Dieser Job kann nun nur noch über das Archiv (_[link to archive]_) gefunden werden.
 >   
@@ -128,7 +128,7 @@
 >
 > -----------------------------------------  
 >    
-> **Dear _[name of student/staff]_**  
+> **Dear _[name of administration]_**  
 >    
 > the job _[add job offer name & link automatically]_ has now ended. You can find it in our archive (_[link to archive]_).
 >    
@@ -145,7 +145,7 @@
 
 > (For an English translation, scroll down.)  
 > 
-> **Hallo _[name of student/staff]_,**  
+> **Hallo _[name of adminstration]_,**  
 >
 > der Job _[add job offer name & link automatically]_ wurde soeben verlängert. Das neue Enddatum ist: _[new end date]_.  
 >  
@@ -157,7 +157,7 @@
 > 
 > -----------------------------------------  
 >    
-> **Dear _[name of student/staff]_**  
+> **Dear _[name of administration]_**  
 >    
 > the job _[add job offer name & link automatically]_ has been prolonged. The new end date is: _[new end date]_.
 >    
