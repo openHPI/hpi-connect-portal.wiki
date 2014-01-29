@@ -9,7 +9,7 @@
 > Mit freundlichen Grüßen,  
   
 >    
-> ## or on the english version
+# or on the english version
 >    
 > **Dear Sir or Madam,**  
 >    
