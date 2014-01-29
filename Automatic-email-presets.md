@@ -145,7 +145,7 @@ The text will be submitted as a part of the next email:
 
 > (For an English translation, scroll down.)  
 > 
-> **Hallo _[name administration]_,**
+> **Sehr geehrte Damen und Herren,**
 >
 > der Job _[add job offer name & link automatically]_ wurde soeben geschlossen. Dieser Job kann nun nur noch über das Archiv (_[link to archive]_) gefunden werden.
 >   
@@ -157,7 +157,7 @@ The text will be submitted as a part of the next email:
 >
 > -----------------------------------------  
 >    
-> **Dear _[name of administration]_**  
+> **Dear Sir or Madam**  
 >    
 > the job _[add job offer name & link automatically]_ has now ended. You can find it in our archive (_[link to archive]_).
 >    
@@ -174,7 +174,7 @@ The text will be submitted as a part of the next email:
 
 > (For an English translation, scroll down.)  
 > 
-> **Hallo _[name of adminstration]_,**  
+> **Sehr geehrte Damen und Herren,**  
 >
 > der Job _[add job offer name & link automatically]_ wurde soeben verlängert. Das neue Enddatum ist: _[new end date]_.  
 >  
@@ -186,7 +186,7 @@ The text will be submitted as a part of the next email:
 > 
 > -----------------------------------------  
 >    
-> **Dear _[name of administration]_**  
+> **Dear Sir or Madam**  
 >    
 > the job _[add job offer name & link automatically]_ has been prolonged. The new end date is: _[new end date]_.
 >    
