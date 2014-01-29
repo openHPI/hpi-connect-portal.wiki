@@ -1,5 +1,6 @@
 ### Application email (text thats shown on default when I click on apply)
- ## on the german version:
+
+### on the german version:
 
 > **Sehr geehrte Damen und Herren,**  
 >    
@@ -7,10 +8,10 @@
 >    
 >    
 > Mit freundlichen Grüßen,  
-  
->    
-# or on the english version
->    
+      
+### or on the english version
+
+   
 > **Dear Sir or Madam,**  
 >    
 > I would like to apply for your job offer.
