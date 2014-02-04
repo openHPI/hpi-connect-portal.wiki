@@ -298,3 +298,27 @@ The text will be submitted as a part of the next email:
 > _The HPI-HiWi-Portal Team._
 >
 > (This is an automatically created email, please do not respond to it.)  
+
+# to administration new Student for Joboffer
+
+> (For an English translation, scroll down.)
+
+> Sehr geehrte Damen und Herren,
+>
+> [add name & link of student] wurde soeben für das Jobangebot [add name & link of student] eingestellt.
+>
+> Grüße,
+> Das HPI-HiWi-Portal Team.
+>
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)
+>
+> ----------------------------------------- 
+>
+> Dear Sir or Madam, 
+>
+> [add name & link of student] is been accepted for the job offer [add name & link of student].
+>
+> Regards,
+> The HPI-HiWi-Portal Team.
+
+> (This is an automatically created email, please do not respond to it.
