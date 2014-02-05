@@ -37,7 +37,7 @@ The text will be submitted as a part of the next email:
 >
 > -----------------------------------------  
 >    
-> **Dear _[name of staff]_**  
+> **Dear _[name of staff]_**,
 >    
 > _[name of applicant & link to profile]_ applied for the job offer _[add job offer name & link automatically]_. Have a look at the profile and decide if you want to confirm this application.
 >  
@@ -99,7 +99,7 @@ The text will be submitted as a part of the next email:
 >  
 > -----------------------------------------  
 >    
-> **Dear _[name of staff]_**  
+> **Dear _[name of staff]_**,  
 >    
 > your job offer _[add job offer name & link automatically]_ has been accepted. Students can now apply for this job.
 >    
@@ -128,7 +128,7 @@ The text will be submitted as a part of the next email:
 > 
 > -----------------------------------------  
 >    
-> **Dear _[name of staff]_**  
+> **Dear _[name of staff]_**, 
 >    
 > unfortunately, your job offer _[add job offer name & link automatically]_ has not been accepted. It will not be displayed on the HPI-HiWi-Portal For further information please contact _[name of deputy]_.
 >    
@@ -157,7 +157,7 @@ The text will be submitted as a part of the next email:
 >
 > -----------------------------------------  
 >    
-> **Dear Sir or Madam**  
+> **Dear Sir or Madam**,
 >    
 > the job _[add job offer name & link automatically]_ has now ended. You can find it in our archive (_[link to archive]_).
 >    
@@ -186,7 +186,7 @@ The text will be submitted as a part of the next email:
 > 
 > -----------------------------------------  
 >    
-> **Dear Sir or Madam**  
+> **Dear Sir or Madam**,  
 >    
 > the job _[add job offer name & link automatically]_ has been prolonged. The new end date is: _[new end date]_.
 >    
@@ -258,7 +258,7 @@ The text will be submitted as a part of the next email:
 > 
 > ----------------------------------------- 
 >
-> **Dear _[name of student]_**  
+> **Dear _[name of student]_**, 
 >    
 > we're sorry, your application for the job offer _[add job offer name & link automatically]_ has not been accepted.
 > Why don't you try it again and have a look at our job offers _[add link to job offer overview]_? 
@@ -289,7 +289,7 @@ The text will be submitted as a part of the next email:
 >
 > ----------------------------------------- 
 >
-> **Dear _[name of student]_**  
+> **Dear _[name of student]_**,  
 >    
 > congratulation! Your application for the job offer _[add job offer name & link automatically]_ has been accepted. We wish you all the best for you new job!
 >    
