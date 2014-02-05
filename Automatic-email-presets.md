@@ -305,47 +305,47 @@ The text will be submitted as a part of the next email:
 > (This is an automatically created email, please do not respond to it.)  
 
 
-# Email  administration new Student for Joboffer
+> # Email  administration new Student for Joboffer
 
-(For an English translation, scroll down.)
+> (For an English translation, scroll down.)
 
-Sehr geehrte Damen und Herren,
+> Sehr geehrte Damen und Herren,
 
-[add name & link of student] wurde soeben für das Jobangebot [add name & link of job] eingestellt.
-Bitte hinterlegen Sie folgende Informationen im System:
+> [add name & link of student] wurde soeben für das Jobangebot [add name & link of job] eingestellt.
+> Bitte hinterlegen Sie folgende Informationen im System:
 
-     title: "Titel: "
-      student: "Studentenname: "
-      employer: "Arbeitgeber: "
-      staff: "Verantwortlicher Mitarbeiter: "
-      room: "Raum: "
-      duration: "Zeitraum: "
-      salary: "Vergütung: "
-      description: "Beschreibung: "
+>      title: "Titel: "
+>       student: "Studentenname: "
+>       employer: "Arbeitgeber: "
+>       staff: "Verantwortlicher Mitarbeiter: "
+>       room: "Raum: "
+>       duration: "Zeitraum: "
+>       salary: "Vergütung: "
+>       description: "Beschreibung: "
 
 
-Grüße, Das HPI-HiWi-Portal Team.
+> Grüße, Das HPI-HiWi-Portal Team.
 
-(Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)
+> (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)
 
----------------------
+> ---------------------
 
-Dear Sir or Madam,
+> Dear Sir or Madam,
 
-[add name & link of student] has been accepted for the job offer [add name & link of job].
-Please use the following information to update your system:
+> [add name & link of student] has been accepted for the job offer [add name & link of job].
+> Please use the following information to update your system:
 
-  title: "Title: "
-      student: "Student name: "
-      employer: "Employer: "
-      staff: "Responsible staff member: "
-      room: "Room: "
-      duration: "Duration: "
-      salary: "Salary: " 
-      description: "Description: "
+>   title: "Title: "
+>       student: "Student name: "
+>       employer: "Employer: "
+>       staff: "Responsible staff member: "
+>       room: "Room: "
+>       duration: "Duration: "
+>       salary: "Salary: " 
+>       description: "Description: "
 
-Regards, The HPI-HiWi-Portal Team.
+> Regards, The HPI-HiWi-Portal Team.
 
-(This is an automatically created email, please do not respond to it.
+> (This is an automatically created email, please do not respond to it.
 
- 
+>  
