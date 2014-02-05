@@ -327,6 +327,7 @@ Bitte hinterlegen Sie folgende Informationen im System:
 Grüße, Das HPI-HiWi-Portal Team.
 
 (Dies ist eine maschinell erstellte Email, bitte antworte nicht darauf.)
+
 ---------------------
 
 Dear Sir or Madam,
