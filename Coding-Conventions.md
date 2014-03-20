@@ -31,5 +31,6 @@
 * heavy models, light controllers
 * :only before :except, but whatever is shorter
 * limit number of instance variables shared between controller & view
+* order of controller actions: index, show, new, create, edit, update, destroy, custom actions
 * order of model contents: constants, attributes, associations, nested attributes, named scopes, validations, callbacks, public methods, private methods
 * annotate models after migrations
