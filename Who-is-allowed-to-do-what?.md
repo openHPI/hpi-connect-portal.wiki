@@ -24,7 +24,6 @@ _Note that the following definition is positive-only, meaning: If something is n
 - see students working on a job in a listing on the job-details page
 - can view the profile of a student and staff member
 - can view the students who applied for a job offer of their chair
-- can view and sort/search/filter a students-overview page
 
 **staff who is responsible for a job offer:**
 - can give the responsibility for this job offer to another staff of his chair
