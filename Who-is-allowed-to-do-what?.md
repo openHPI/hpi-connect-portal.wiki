@@ -14,13 +14,13 @@ _Note that the following definition is positive-only, meaning: If something is n
 - they have a profile which they can edit, they cannot edit the profile of others (and a thumbnail of the profile picture is shown in the navbar)
 - can contact the staff member who is resonsible for a job offer via a contact button
 
-**students:**
+**students (if activated):**
 - can apply for each open job once
 - can view the profile of a staff member (public profile = profile with all the information the owner off the profile wants to be shown)
 
-**staff:**
-- are associated to a chair
-- can create, edit, delete, reopen and mark as completed job offers for their chairs
+**staff (if employer is activated):**
+- are associated to a employer
+- can create, edit, delete, reopen and mark as completed job offers for their employers
 - see students working on a job in a listing on the job-details page
 - can view the profile of a student and staff member
 - can view the students who applied for a job offer of their chair
