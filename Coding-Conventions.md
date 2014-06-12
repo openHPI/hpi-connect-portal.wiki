@@ -20,7 +20,7 @@
 * use {} for single line blocks but never for multiline blocks
 * use ‘ for strings in ruby or js, “ for html
 * def self.method for class methods
-* use 2 spaces for indentation for ruby code
+* use 2 spaces for indentation for ruby code and html, 4 for javascript and css
 * use symbol: instead of :symbol =>
 * leave 1 space between operators
 * leave 1 new line before classes and methods
