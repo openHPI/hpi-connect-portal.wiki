@@ -11,6 +11,8 @@
 * Im Terminal:
   * User wechseln zu postgres: `sudo su - postgres`  
   * Postgres Command Line starten: `psql`  
+  * Postgres Benutzer anlegen: `create user postgres \password=DEINPASSWOR`  
+  * das Passwort muss in die database.yml übernommen werden
   * Databases „hpi_hiwi_portal_development“ und „hpi_hiwi_portal_test“ mit Owner „postgres“ anlegen
   * bundle install
   * mit homebrew imagemagick installieren
