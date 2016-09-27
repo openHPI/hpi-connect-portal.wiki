@@ -9,7 +9,8 @@
   * oder mit „pg_ctl start -D ~/postgres/„
 * In database.yml Konfigurationseinstellungen nachlesen
 * Im Terminal:
-  * "createuser postgres"
+  * User wechseln zu postgres: `sudo su - postgres`  
+  * Postgres Command Line starten: `psql`  
   * Databases „hpi_hiwi_portal_development“ und „hpi_hiwi_portal_test“ mit Owner „postgres“ anlegen
   * bundle install
   * mit homebrew imagemagick installieren
