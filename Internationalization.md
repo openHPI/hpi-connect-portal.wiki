@@ -1,68 +1,40 @@
-### defining a new translation rule
+Internationalization refers to translation of text elements as well as localization of  numeric, date and time formats.
 
-1. labels, buttons, headline, etc. have to be changed in the views
+## Translating text elements in views
+
+Text elements in views should never be hardcoded in one language. Instead, use the [Rails Internationalization (I18n) API](http://guides.rubyonrails.org/i18n.html) so the text is displayed in the correct language according to the user's preference.
       
-    Before: `<h1> "Job Offers" </h1>`
-    After: `<h1> <%= t("job_offers.headline") %> </h1>`
+Before: `<h1>Job Offers</h1>`
 
-  * note: <%= %> has to be added in this case, since we are executing ruby logic!
-  * note: this syntax: t "job_offers.headline" is also possible but please use parenthesis to make it more robust against errors
+After: `<h1><%= t("job_offers.headline") %></h1>`
 
-2. add an entry (in this case) to the config/locales/views/job_offers/en.yml + de.yml file
-  en.yml:
-  
+The correct translations for the text element need to be supplied. In this case, they should be added to the following two files: `config/locales/views/job_offers/en.yml` and `config/locales/views/job_offers/en.yml`.
+
+Follow the following structure:
+
     en:
       job_offers:
         headline: "Job Offers"
-
-  de.yml:
 
     de:
       job_offers:
         headline: "Stellenangebote"
 
+## Translating model attributes
 
+For each model a `de.yml` and `en.yml` file must be created in config/locales/models/<modelname>, where <modelname> is the name of the model in singular form. The files should contain all the model attributes with their corresponding translations.
 
-### models vs views
+Before: `<%= label_tag :chair %>`
 
-+ For each model a de.yml and en.yml file should be created in config/locales/models/MODELNAME
-  - the MODELNAME folder name should be singular
-  - the en.yml and de.yml files should contain all the model attributes with their corresponding names
-  - Example:
+After : `<%= label_tag t("activerecord.attributes.job_offer.chair") %>`
 
-      Before: `<%= label_tag :chair %>`
-      After : `<%= label_tag t("activerecord.attributes.job_offer.chair") %>`
+## Translating basic bootstrap elements
 
-+ For each view a de.yml and en.yml file should be created in config/locales/views/VIEWNAME
-  - the VIEWNAME folder name should be plural
-  - the en.yml and de.yml files should contain all names for UI elements that are NOT either model attribute names or basic button names like "edit", "new", etc..
-  -Example(the example from above):
+The two files in the `/config/locales/defaults` folder supply translations for simple element names like "Edit", "New", etc.
 
-        Before: `<h1> "Job Offers" </h1>`
-        After: `<h1> <%= t("job_offers.headline") %> </h1>`
-
-
-
-
-### basic bootstrap elements
-
-In the /config/locales/defaults folder there are 2 files: en.bootstrap.yml and de.bootstrap.yml which include translations for simple element names like "edit", "new", etc..
-
-
-
-
-### date formats
+## Internationalizing dates
 
 If a date is displayed, it is possible to internationalize the format of the date by doing this:
 
     Before: <%= job_offer.start_date %>
     After : <%= l(job_offer.start_date) %>
-
-
-
-
-### Switching between languages to test your language rules
-
-+ At the moment the default language is english
-+ If you want to switch to german, you have to pass the locale parameter in the url:
-    http://localhost:3000/?locale=de
