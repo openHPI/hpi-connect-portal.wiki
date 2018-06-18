@@ -23,7 +23,7 @@ Important: The `SECRET_KEY_BASE` environment variable needs to be set for Unicor
 1. `export SECRET_KEY_BASE=...` (A secret key can be generated with `bundle exec rake secret`, for example.)
 3. `/etc/init.d/unicorn_hpi-career_production start`
 
-This causes a short downtime, but is unavoidable, as Unicorn retains its environment variables during hot restarts (using `restart`). For it to pick up new environent variables, it needs to be shut down fully and started again.
+This causes a short downtime, but is unavoidable, as Unicorn retains its environment variables during hot restarts (using `restart`). For it to pick up new environment variables, it needs to be shut down fully and started again.
 
 ## Keeping gems up-to-date
 
