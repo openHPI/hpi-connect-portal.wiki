@@ -9,7 +9,21 @@ for guidance on setting the project up.
 
 ## Test coverage
 
-This project uses the `simplecov` gem which generates a coverage report each time an RSpec run is completed. This tells you how often each line of code in every file is hit by your tests. Ideally, they should all be hit at least once to make sure the tests are able to catch as many mistakes as possible. The test coverage report can be found at `coverage/index.html`. **Write tests for every new code addition!**
+This project uses the `simplecov` gem which generates a coverage report each time an RSpec run is completed. The report shows how often each line of code in every file is hit by the tests. Ideally, they should all be hit at least once to make sure the tests are able to catch as many mistakes as possible. The test coverage report can be found at `coverage/index.html`.
+
+## Troubleshooting: Logs and restarting the server
+
+Unicorn can be restarted using the command `/etc/init.d/unicorn_hpi-career_production restart`.
+Nginx can be restarted using the command `/etc/init.d/nginx restart`.
+The most important logs can be found at `/var/logs/nginx/error.log` and `/var/www/hpi-career/current/log/unicorn.log`.
+
+Important: The `SECRET_KEY_BASE` environment variable needs to be set for Unicorn to function correctly. If, for some reason, it becomes unset, the page will display an error message and `unicorn.log` will show that `SECRET_KEY_BASE` is missing. The following fix works:
+
+1. `/etc/init.d/unicorn_hpi-career_production stop`
+1. `export SECRET_KEY_BASE=...` (A secret key can be generated with `bundle exec rake secret`, for example.)
+3. `/etc/init.d/unicorn_hpi-career_production start`
+
+This causes a short downtime, but is unavoidable, as Unicorn retains its environment variables during hot restarts (using `restart`). For it to pick up new environent variables, it needs to be shut down fully and started again.
 
 ## Keeping gems up-to-date
 
