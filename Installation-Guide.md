@@ -1,6 +1,6 @@
 # Installation Guide
 
-Die Anleitung gilt für Linux- bzw. Ubuntu-Rechner. Bei anderen Betriebssystemen sind dieselben grundsätzlichen Schritte durchzuführen, die Befehle können aber anders lauten.
+Die Anleitung wurde auf einem Ubuntu-Rechner getestet. Bei anderen Betriebssystemen sind dieselben grundsätzlichen Schritte durchzuführen, die Befehle können aber anders lauten.
 
 ## Schritt 0: Repository klonen
 
