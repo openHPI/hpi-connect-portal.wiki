@@ -20,7 +20,7 @@
   host: localhost
   port: 5432
 ```
-7. Der passende Nutzer muss nun in der Postgres-Kommandozeile angelegt werden. Dazu den Nutzer wechseln: `sudo su - postgres` und dann die Postgres-Kommandozeile starten: `psql` und den Postgres-Nutzer anlegen: `create user postgres \password=meintollespasswort`
+7. Der passende Nutzer muss nun in der Postgres-Kommandozeile angelegt werden. Dazu den Nutzer wechseln: `sudo su - postgres` und dann die Postgres-Kommandozeile starten: `psql` und den Postgres-Nutzer anlegen: `create user postgres` sowie sein Passwort setzen: `\password postgres`.
 8. Es sollten auch gleich Datenbanken namens `hpi_hiwi_portal_development` und `hpi_hiwi_portal_test` mit dem Owner `postgres` angelegt werden. Der Befehl dazu lautet `create database <dbname>;`. Dass die Datenbanken korrekt angelegt wurden, lässt sich mit dem Befehl `\l` prüfen. Die Postgres-Kommandozeile kann danach mit `\q` verlassen werden.
 9. Mit dem Befehl `rake db:setup` werden nun die [benötigten Tabellen](https://github.com/hpi-swt2/hpi-hiwi-portal/blob/master/db/schema.rb) in der Datenbank sowie einige beispielhaften [Seed-Datensätze](https://github.com/hpi-swt2/hpi-hiwi-portal/blob/master/db/seeds.rb) angelegt. (Eine Übersicht der `rake`-Befehle gibt es z.B. [hier](https://stackoverflow.com/a/10302357).)
 10. Das Setup ist abgeschlossen. Mit dem Befehl `rails s` kann nun der Server gestartet werden. Die Webseite sollte nun unter `localhost:3000` erreichbar sein, wenn alles geklappt hat.
