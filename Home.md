@@ -1,6 +1,6 @@
 Refer to
 
-* [Installation Guide](https://github.com/hpi-swt2/hpi-hiwi-portal/wiki/Installation-Guide-German)
+* [Installation Guide](https://github.com/hpi-swt2/hpi-hiwi-portal/wiki/Installation-Guide)
 * [Deployment on VM](https://github.com/hpi-swt2/hpi-hiwi-portal/wiki/Deployment-on-VM)
 
 for guidance on setting the project up.
