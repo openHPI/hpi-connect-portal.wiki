@@ -14,7 +14,11 @@ Es gibt im Wiki eine weitere Seite mit [Coding Conventions](https://github.com/h
 
 3. Eine SSH-Verbindung zum Server muss möglich sein. Dafür muss etwa eine VPN-Verbindung zu `vpn.hpi.de` bestehen. **Es empfiehlt sich vorallem bei größeren Änderungen, zunächst auf den Staging-Server zu deployen, um die Änderungen in realistischer Umgebung zu testen:** `cap staging deploy`
 
-   Dann kann mithilfe des Befehls `cap production deploy` (mithilfe des Gems `capistrano`) der aktuelle Stand des `master`-Branches auf den Server deployed werden. Dabei werden auch automatisch die Gems so installiert, wie in `Gemfile.lock` beschrieben, und der Server-Prozess (`unicorn`) auf dem Server neugestartet.   
+   Dann kann mithilfe des Befehls `cap production deploy` (mithilfe des Gems `capistrano`) der aktuelle Stand des `master`-Branches auf den Server deployed werden. Dabei werden auch automatisch die Gems so installiert, wie in `Gemfile.lock` beschrieben, und der Server-Prozess (`unicorn`) auf dem Server neugestartet.
+
+#### Errbit
+
+In `config/initializers/errbit.rb` kann die URL einer Errbit-Instanz eingetragen werden. An diese werden dann alle schwerwiegenderen (nicht abgefangenen) Fehler während der Ausführung des Servers gesendet. Aktuell liegt diese Errbit-Instanz unter [https://hpi-connect-errbit.herokuapp.com](https://hpi-connect-errbit.herokuapp.com). Dort kann man sich einloggen und die Fehlermeldungen einsehen. Um schneller auf Fehler aufmerksam zu werden, empfiehlt sich auch, dort z.B. eine Weiterleitung in einen Slack-Channel einzurichten.
 
 #### Testabdeckung
 
