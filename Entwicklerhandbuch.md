@@ -10,8 +10,6 @@ Es gibt im Wiki eine weitere Seite mit [Coding Conventions](https://github.com/h
 
 1. Die Änderung muss auf dem `master`-Branch committed sein. Es empfiehlt sich nicht, direkt auf dem `master`-Branch zu arbeiten -- Änderungen sollten zunächst auf einem anderen Branch vorgenommen werden und dann in den `master`-Branch ge`merge`t werden.
 
-2. Es muss eine `config/deploy.rb`-Datei angelegt werden. Es empfiehlt sich, die `config/deploy.example.rb`-Datei zu kopieren und den eigenen Nutzernamen auf dem Server unter `:deploy_user` einzutragen.
-
 3. Eine SSH-Verbindung zum Server muss möglich sein. Dafür muss etwa eine VPN-Verbindung zu `vpn.hpi.de` bestehen. **Es empfiehlt sich vorallem bei größeren Änderungen, zunächst auf den Staging-Server zu deployen, um die Änderungen in realistischer Umgebung zu testen:** `cap staging deploy`
 
    Dann kann mithilfe des Befehls `cap production deploy` (mithilfe des Gems `capistrano`) der aktuelle Stand des `master`-Branches auf den Server deployed werden. Dabei werden auch automatisch die Gems so installiert, wie in `Gemfile.lock` beschrieben, und der Server-Prozess (`unicorn`) auf dem Server neugestartet.
