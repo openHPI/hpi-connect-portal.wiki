@@ -26,7 +26,7 @@ This project uses the `simplecov` gem which generates a coverage report each tim
 
 Unicorn can be restarted using the command `/etc/init.d/unicorn_hpi-career_production restart`.
 Nginx can be restarted using the command `/etc/init.d/nginx restart`.
-The most important logs can be found at `/var/logs/nginx/error.log` and `/var/www/hpi-career/current/log/unicorn.log`.
+The most important logs can be found at `/var/log/nginx/error.log` and `/var/www/hpi-career/current/log/unicorn.log`.
 
 Important: The `SECRET_KEY_BASE` environment variable needs to be set for Unicorn to function correctly. If, for some reason, it becomes unset, the page will display an error message and `unicorn.log` will show that `SECRET_KEY_BASE` is missing. The following fix works:
 
