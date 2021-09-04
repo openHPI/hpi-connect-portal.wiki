@@ -4,7 +4,7 @@ Die Anleitung wurde auf einem Ubuntu-Rechner getestet. Bei anderen Betriebssyste
 
 ## Schritt 0: Repository klonen
 
-`git clone https://github.com/hpi-swt2/hpi-hiwi-portal.git && cd hpi-hiwi-portal`
+`git clone https://github.com/openHPI/hpi-connect-portal.git && cd hpi-connect-portal`
 
 ## Schritt 1: Installation von Ruby
 
@@ -14,13 +14,13 @@ Die Anleitung wurde auf einem Ubuntu-Rechner getestet. Bei anderen Betriebssyste
 2. Zur Installation von Ruby und den Gems sind einige Pakete, z.B. ein C-Compiler, notwendig. Damit es also später keine Fehlermeldungen gibt, nun folgende Pakete installieren:
 
    `sudo apt install git build-essential libssl-dev libreadline-dev zlib1g-dev libpq-dev`
-3. Nun kann Ruby selbst installiert werden. Aktuell verwendet das Jobportal die Ruby-Version 2.5.1 (siehe [Gemfile](https://github.com/hpi-swt2/hpi-hiwi-portal/blob/master/Gemfile#L2)). Falls ein Versionsmanager verwendet wird, lautet der Befehl dazu:
+3. Nun kann Ruby selbst installiert werden. Aktuell verwendet das Jobportal die Ruby-Version 2.6.2 (siehe [Gemfile](https://github.com/openHPI/hpi-connect-portal/blob/master/Gemfile#L2)). Falls ein Versionsmanager verwendet wird, lautet der Befehl dazu:
 
-   `rvm install 2.5.1` bzw. `rbenv install 2.5.1`
+   `rvm install 2.6.2` bzw. `rbenv install 2.6.2`
 
 4. Die Version sollte danach als Default-Version eingestellt bzw. aktiviert werden:
 
-   `rvm --default use 2.5.1` bzw. `rbenv local 2.5.1`
+   `rvm --default use 2.6.2` bzw. `rbenv local 2.6.2`
 
 5. Mit `ruby -v` kann geprüft werden, dass die richtige Ruby-Version installiert und aktiv ist.
 
@@ -42,7 +42,7 @@ Die Anleitung wurde auf einem Ubuntu-Rechner getestet. Bei anderen Betriebssyste
 
    Der Befehl zum Starten von Postgres wird nach der Installation im Terminal angezeigt. Genauere Hinweise lassen sich im Internet finden, falls nötig.
 
-2. Für die Verbindung zur Datenbank wird eine Konfigurationsdatei benötigt. Dazu kann eine Kopie der Datei [config/database.travis.yml](https://github.com/hpi-swt2/hpi-hiwi-portal/blob/master/config/database.travis.yml) erstellt werden. Die neue Datei soll `config/database.yml` heißen.
+2. Für die Verbindung zur Datenbank wird eine Konfigurationsdatei benötigt. Dazu kann eine Kopie der Datei [config/database.ci.yml](https://github.com/openHPI/hpi-connect-portal/blob/master/config/database.ci.yml) erstellt werden. Die neue Datei soll `config/database.yml` heißen.
 
    Dann müssen `password`-Zeilen für die `development`- und `test`-Umgebungen hinzugefügt werden, z.B. so:
 ```development:
@@ -64,7 +64,7 @@ Die Anleitung wurde auf einem Ubuntu-Rechner getestet. Bei anderen Betriebssyste
 
    Dass die Datenbanken korrekt angelegt wurden, lässt sich mit dem Befehl `\l` prüfen. Die Postgres-Kommandozeile kann danach mit `\q` verlassen werden.
 
-5. Mit dem Befehl `rake db:setup` werden nun die [benötigten Tabellen](https://github.com/hpi-swt2/hpi-hiwi-portal/blob/master/db/schema.rb) in der Datenbank sowie einige beispielhaften [Seed-Datensätze](https://github.com/hpi-swt2/hpi-hiwi-portal/blob/master/db/seeds.rb) angelegt.
+5. Mit dem Befehl `rake db:setup` werden nun die [benötigten Tabellen](https://github.com/openHPI/hpi-connect-portal/blob/master/db/schema.rb) in der Datenbank sowie einige beispielhaften [Seed-Datensätze](https://github.com/openHPI/hpi-connect-portal/blob/master/db/seeds.rb) angelegt.
 
    (Eine Übersicht der `rake`-Befehle gibt es z.B. [hier](https://stackoverflow.com/a/10302357).)
 
@@ -72,7 +72,7 @@ Die Anleitung wurde auf einem Ubuntu-Rechner getestet. Bei anderen Betriebssyste
 
 1. Das Setup ist abgeschlossen. Mit dem Befehl `bundle exec rails s` kann nun der Server gestartet werden. Die Webseite sollte nun unter `localhost:3000` erreichbar sein, wenn alles geklappt hat.
 
-   Man kann sich mit den [Zugangsdaten der Seed-User](https://github.com/hpi-swt2/hpi-hiwi-portal/blob/master/db/seeds.rb#L117) einloggen.
+   Man kann sich mit den [Zugangsdaten der Seed-User](https://github.com/openHPI/hpi-connect-portal/blob/master/db/seeds.rb#L117) einloggen.
 
 ## Schritt 5: Ausführen der Tests
 
