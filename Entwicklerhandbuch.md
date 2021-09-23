@@ -31,7 +31,7 @@ The most important logs can be found at `/var/log/nginx/error.log` and `/var/www
 Important: The `SECRET_KEY_BASE` environment variable needs to be set for Unicorn to function correctly. If, for some reason, it becomes unset, the page will display an error message and `unicorn.log` will show that `SECRET_KEY_BASE` is missing. The following fix works:
 
 1. `/etc/init.d/unicorn_hpi-career_production stop`
-1. `export SECRET_KEY_BASE=...` (A secret key can be generated with `bundle exec rake secret`, for example.)
+1. Set `export SECRET_KEY_BASE=...` if not already set. (A secret key can be generated with `bundle exec rake secret`, for example.)
 3. `/etc/init.d/unicorn_hpi-career_production start`
 
 This causes a short downtime, but is unavoidable, as Unicorn retains its environment variables during hot restarts (using `restart`). For it to pick up new environment variables, it needs to be shut down fully and started again.
