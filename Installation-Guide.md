@@ -14,13 +14,13 @@ Die Anleitung wurde auf einem Ubuntu-Rechner getestet. Bei anderen Betriebssyste
 2. Zur Installation von Ruby und den Gems sind einige Pakete, z.B. ein C-Compiler, notwendig. Damit es also später keine Fehlermeldungen gibt, nun folgende Pakete installieren:
 
    `sudo apt install git build-essential libssl-dev libreadline-dev zlib1g-dev libpq-dev`
-3. Nun kann Ruby selbst installiert werden. Aktuell verwendet das Jobportal die Ruby-Version 2.6.2 (siehe [Gemfile](https://github.com/openHPI/hpi-connect-portal/blob/master/Gemfile#L2)). Falls ein Versionsmanager verwendet wird, lautet der Befehl dazu:
+3. Nun kann Ruby selbst installiert werden. Aktuell verwendet das Jobportal die Ruby-Version 2.7.4 (siehe [Gemfile](https://github.com/openHPI/hpi-connect-portal/blob/master/Gemfile#L2)). Falls ein Versionsmanager verwendet wird, lautet der Befehl dazu:
 
-   `rvm install 2.6.2` bzw. `rbenv install 2.6.2`
+   `rvm install 2.7.4` bzw. `rbenv install 2.7.4`
 
 4. Die Version sollte danach als Default-Version eingestellt bzw. aktiviert werden:
 
-   `rvm --default use 2.6.2` bzw. `rbenv local 2.6.2`
+   `rvm --default use 2.7.4` bzw. `rbenv local 2.7.4`
 
 5. Mit `ruby -v` kann geprüft werden, dass die richtige Ruby-Version installiert und aktiv ist.
 
@@ -28,7 +28,7 @@ Die Anleitung wurde auf einem Ubuntu-Rechner getestet. Bei anderen Betriebssyste
 
 1. Zum Installieren der restlichen Gems, die das Ruby-Projekt verwendet, wird das Gem `bundler` benötigt:
 
-   `gem install bundler -v 1.16.4`
+   `gem install bundler -v 2.1.4`
 
 2. Nun können die Gems selbst installiert werden:
 
