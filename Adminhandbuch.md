@@ -1,18 +1,18 @@
 Hier findest du alle Anleitungen zu den täglichen Aufgaben des Admin es HPI Connect Portals.
 
 Generelles:
-- Mit den Servern verbinden
-- Rails Konsole öffnen
-- Versionen der deployten Webseiten sehen
-- Neue Versionen deployen
-- Rollback - Hilfe! Nach dem Deployment ist alles kaputt!
-- Etwas funktioniert nicht - wo fange ich an?
-- Eine Security Vulnerability! Was tun?
+- [Mit den Servern verbinden](https://github.com/openHPI/hpi-connect-portal/wiki/Adminhandbuch#mit-den-servern-verbinden)
+- [Rails Konsole öffnen](https://github.com/openHPI/hpi-connect-portal/wiki/Adminhandbuch#rails-konsole-%C3%B6ffnen)
+- [Versionen der deployten Webseiten sehen](https://github.com/openHPI/hpi-connect-portal/wiki/Adminhandbuch#versionen-der-deployten-webseiten-sehen)
+- [Neue Versionen deployen](https://github.com/openHPI/hpi-connect-portal/wiki/Adminhandbuch#neue-versionen-deployen)
+- [Rollback - Hilfe! Nach dem Deployment ist alles kaputt!](https://github.com/openHPI/hpi-connect-portal/wiki/Adminhandbuch#rollback---hilfe-nach-dem-deployment-ist-alles-kaputt)
+- [Etwas funktioniert nicht - wo fange ich an?](https://github.com/openHPI/hpi-connect-portal/wiki/Adminhandbuch#etwas-funktioniert-nicht---wo-fange-ich-an)
+- [Eine Security Vulnerability! Was tun?](https://github.com/openHPI/hpi-connect-portal/wiki/Adminhandbuch#eine-security-vulnerability-was-tun)
 
 Administratives:
-- Passwörter von Usern zurücksetzen
-- Hinzufügen neuer Alumni
-- Beantworten technischer Fragen
+- [Passwörter von Usern zurücksetzen](https://github.com/openHPI/hpi-connect-portal/wiki/Adminhandbuch#passw%C3%B6rter-von-usern-zur%C3%BCcksetzen)
+- [Hinzufügen neuer Alumni](https://github.com/openHPI/hpi-connect-portal/wiki/Adminhandbuch#hinzuf%C3%BCgen-neuer-alumni)
+- [Beantworten technischer Fragen](https://github.com/openHPI/hpi-connect-portal/wiki/Adminhandbuch#beantworten-technischer-fragen)
 
 ## Generelles How-To
 #### Mit den Servern verbinden
@@ -101,7 +101,7 @@ Wenn es keinen PR gibt, dann google die Lücke und lese nach, was gemacht werden
 
 Häufiger kommt es vor, dass für ein Unternehmen, weder Email noch Passwort für den Account bekannt ist. Das ist deine Challenge als Detektiv:in einzugreifen und den Tag zu retten!
 Dafür musst du auf die Production Datenbank ein wenig mit der Rails Konsole herumspielen. Da hast du Zugriff auf alle User.
-Meistens bekommst du nur den Namen des Unternehmens oder eine Email Adresse. In folgenden Datanenbanken kannst du mit den Befehlen der Rails Konsole dich schnell zurechtfinden: User, Staff, Employer
+Meistens bekommst du nur den Namen des Unternehmens oder eine Email Adresse. In folgenden Datanenbanken kannst du mit den Befehlen der Rails Konsole dich schnell zurechtfinden: `User`, `Staff`, `Employer`
 Folgende Befehle (anhand der Datenbank User gezeigt) sind nützlich:
 `User.last` - zeigt dir den letzten User
 `User.all` - zeigt dir alle User
