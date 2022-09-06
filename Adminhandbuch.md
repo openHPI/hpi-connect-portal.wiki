@@ -53,6 +53,7 @@ Administratives:
 - snx für vpn
 - dann im Browser IP des Servers aufrufen
     - prod → [172.16.64.97](http://172.16.64.97/)
+        -> das geht nicht richtig, deswegen lieber hier: https://www.hpi.uni-potsdam.de/connect/jobportal/de
     - stag → [172.16.65.86](http://172.16.65.86/)
 
 #### Neue Versionen deployen
