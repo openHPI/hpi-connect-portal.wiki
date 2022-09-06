@@ -1,5 +1,7 @@
 # Entwicklerhandbuch
 
+Als Admin des Connect Portals ist auch das [Adminhandbuch](https://github.com/openHPI/hpi-connect-portal/wiki/Adminhandbuch) sinnvoll.
+
 ## Coding-Style
 
 Es gibt im Wiki eine weitere Seite mit [Coding Conventions](https://github.com/hpi-swt2/hpi-hiwi-portal/wiki/Coding-Conventions). Für Tests sind auch die Richtlinien von [http://www.betterspecs.org/](http://www.betterspecs.org/) hilfreich.
